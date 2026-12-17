@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "meta": {
+    "projectId": "643142104537952",
+    "framework": "vite"
+  },
+  "command": {
+    "install": "npm install",
+    "dev": "npm run dev -- --host 0.0.0.0",
+    "build": "npm run build",
+    "zip": "$system-zip frontend:./dist"
+  }
+}
